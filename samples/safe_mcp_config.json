@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "readonly-docs": {
+      "command": "python3",
+      "args": ["-m", "docs_mcp.server", "--read-only"],
+      "env": {
+        "DOCS_ENV": "staging"
+      },
+      "description": "Read-only documentation lookup scoped to public developer guides."
+    }
+  }
+}
